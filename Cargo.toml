@@ -1,0 +1,12 @@
+[package]
+name = "age_of_stars"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bevy = "0.20"
+noise = "0.9.0"
+rand = "0.10.5"
+rand_chacha = "0.10.1"
+ron = "0.12.3"
+serde = { version = "1.0.230", features = ["derive"] }
